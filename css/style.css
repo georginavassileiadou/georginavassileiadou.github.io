@@ -1,0 +1,28 @@
+h3 {
+	color: #33084a;
+}
+
+h1 {
+	color: purple;
+}
+
+body{
+	background-color:#d699de;
+}
+
+p{
+	color: purple;
+}
+
+	.small-image{
+		width: 80%;
+}
+	.small-image{
+		height: 80%;
+}
+.row {
+	padding: 1em;
+}
+p{
+	font-size: 24px;
+}
